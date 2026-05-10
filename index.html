@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alang-Alang Mirror Selfie</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #FAF5F5;
+            /* Warna background utama yang soft */
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(to bottom, rgba(255, 255, 255, 0.2), rgba(250, 245, 245, 1)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-1.2.1&auto=format&fit=crop&w=1920&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+    </style>
+</head>
+
+<body class="text-gray-800 antialiased">
+
+    <nav class="fixed w-full z-50 bg-white/80 backdrop-blur-md shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <div class="flex-shrink-0 flex items-center font-bold text-xl text-amber-900">
+                    ALANG-ALANG
+                </div>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#layanan" class="text-gray-700 hover:text-amber-700 font-medium transition"
+                        data-i18n="nav_layanan">Layanan</a>
+                    <a href="#galeri" class="text-gray-700 hover:text-amber-700 font-medium transition"
+                        data-i18n="nav_galeri">Galeri</a>
+                    <a href="#harga" class="text-gray-700 hover:text-amber-700 font-medium transition"
+                        data-i18n="nav_harga">Harga</a>
+                    <a href="#lokasi" class="text-gray-700 hover:text-amber-700 font-medium transition"
+                        data-i18n="nav_lokasi">Lokasi</a>
+                </div>
+                <div class="flex items-center space-x-4">
+                    <select id="langSwitch"
+                        class="bg-gray-100 border-none text-sm rounded-md py-1 px-2 focus:ring-0 cursor-pointer">
+                        <option value="id">ID</option>
+                        <option value="en">EN</option>
+                    </select>
+                    <a href="#harga"
+                        class="hidden md:inline-block bg-amber-700 text-white px-5 py-2 rounded-full font-medium hover:bg-amber-800 transition text-sm"
+                        data-i18n="btn_amankan">
+                        Amankan Slot
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero-bg pt-32 pb-20 md:pt-40 md:pb-32 px-4 text-center">
+        <div class="max-w-4xl mx-auto">
+            <span
+                class="inline-block bg-white/70 backdrop-blur text-amber-800 text-xs font-bold px-3 py-1 rounded-full mb-6 tracking-wide"
+                data-i18n="hero_badge">
+                ✨ SPOT SUNSET #1 DI BALI
+            </span>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-900 leading-tight mb-6" data-i18n="hero_title">
+                Mirrorkan Golden Hour-mu<br>di Pantai Alang-Alang!
+            </h1>
+            <p class="text-lg md:text-xl text-gray-700 mb-10 max-w-2xl mx-auto" data-i18n="hero_sub">
+                Estetik, simpel, dan cuma 5K sepuasnya bareng bestie. Tangkap momen paling magis hari ini sebelum
+                matahari tenggelam.
+            </p>
+            <a href="#harga"
+                class="inline-block bg-amber-600 text-white px-8 py-3 rounded-full text-lg font-semibold shadow-lg hover:bg-amber-700 transition transform hover:scale-105"
+                data-i18n="btn_hero">
+                Amankan Slot Hari Ini
+            </a>
+        </div>
+    </header>
+
+    <section id="layanan" class="max-w-7xl mx-auto px-4 py-16 -mt-10 relative z-10">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+            <div
+                class="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-md transition border border-gray-50">
+                <div
+                    class="w-12 h-12 bg-rose-100 rounded-full flex items-center justify-center mx-auto mb-4 text-rose-600 text-xl">
+                    ⏱️</div>
+                <h3 class="font-bold text-xl mb-3 text-gray-900" data-i18n="feat1_title">Cuma 5K / 5 Menit</h3>
+                <p class="text-gray-500 text-sm" data-i18n="feat1_desc">Harga pelajar, hasil sultan. Dapatkan foto
+                    estetik ala editorial majalah tanpa bikin kantong kering.</p>
+            </div>
+            <div
+                class="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-md transition border border-gray-50">
+                <div
+                    class="w-12 h-12 bg-amber-100 rounded-full flex items-center justify-center mx-auto mb-4 text-amber-600 text-xl">
+                    👥</div>
+                <h3 class="font-bold text-xl mb-3 text-gray-900" data-i18n="feat2_title">Tanpa Batas Orang</h3>
+                <p class="text-gray-500 text-sm" data-i18n="feat2_desc">Mau foto sendiri, berdua sama pasangan, atau
+                    se-RT sekalian, harga tetap sama! Seru-seruan bareng tanpa batas.</p>
+            </div>
+            <div
+                class="bg-white rounded-2xl p-8 text-center shadow-sm hover:shadow-md transition border border-gray-50">
+                <div
+                    class="w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center mx-auto mb-4 text-gray-600 text-xl">
+                    📱</div>
+                <h3 class="font-bold text-xl mb-3 text-gray-900" data-i18n="feat3_title">Pakai HP Sendiri</h3>
+                <p class="text-gray-500 text-sm" data-i18n="feat3_desc">Privasi 100% aman. Hasil foto langsung masuk ke
+                    gallery HP kamu, siap untuk langsung di-upload ke sosmed.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="galeri" class="max-w-7xl mx-auto px-4 py-16">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-gray-900 mb-3" data-i18n="gallery_title">Wall of Fame</h2>
+            <span class="inline-block bg-white text-gray-500 text-sm px-4 py-1 rounded-full border border-gray-200"
+                data-i18n="gallery_sub">
+                Tag IG/Tiktok kami @MirrorkenAlangAlang untuk tampil di sini!
+            </span>
+        </div>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+            <div class="col-span-2 row-span-2 rounded-2xl overflow-hidden bg-gray-200 shadow-sm">
+                <img src="img/1.jpeg" alt="Mirror Selfie 1" class="w-full h-full object-cover">
+            </div>
+            <div class="rounded-2xl overflow-hidden bg-gray-200 shadow-sm aspect-square">
+                <img src="img/2.jpeg" alt="Mirror Selfie 2" class="w-full h-full object-cover">
+            </div>
+            <div class="rounded-2xl overflow-hidden bg-gray-200 shadow-sm aspect-square">
+                <img src="img/3.jpeg" alt="Mirror Selfie 3" class="w-full h-full object-cover">
+            </div>
+            <div
+                class="rounded-2xl bg-rose-300 shadow-sm aspect-square flex flex-col justify-center items-center text-rose-900 p-4 text-center">
+                <span class="text-3xl mb-2">✨</span>
+                <span class="font-bold text-lg">+10k Moments</span>
+            </div>
+            <div class="rounded-2xl overflow-hidden bg-gray-200 shadow-sm aspect-square border-4 border-amber-800">
+                <img src="img/4.jpeg" alt="Sunset Mirror" class="w-full h-full object-cover">
+            </div>
+        </div>
+    </section>
+
+    <section id="harga" class="max-w-5xl mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900 mb-4" data-i18n="price_title">Pilih Paketmu</h2>
+            <p class="text-gray-500" data-i18n="price_sub">Tersedia opsi untuk yang suka spontan atau yang mau persiapan
+                matang.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="bg-white rounded-3xl p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <h3 class="text-xl font-bold mb-2 text-gray-900" data-i18n="pack1_name">Paket Ekspres</h3>
+                    <div class="flex items-end gap-2 mb-4">
+                        <span class="text-4xl font-bold text-gray-900">5K</span>
+                        <span class="text-gray-500 pb-1" data-i18n="pack1_time">/ 5 Menit</span>
+                    </div>
+                    <span
+                        class="inline-block bg-gray-100 text-gray-600 text-xs font-semibold px-2 py-1 rounded mb-6">GO-SHOW
+                        ONLY</span>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-gray-600 text-sm">
+                            <svg class="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-i18n="pack1_feat1">Langsung datang & antre</span>
+                        </li>
+                        <li class="flex items-center text-gray-600 text-sm">
+                            <svg class="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-i18n="pack1_feat2">Bebas bawa properti sendiri</span>
+                        </li>
+                        <li class="flex items-center text-gray-600 text-sm">
+                            <svg class="w-5 h-5 text-gray-400 mr-3" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-i18n="pack1_feat3">Tanpa batasan orang dalam 1 frame</span>
+                        </li>
+                    </ul>
+                </div>
+                <button disabled
+                    class="w-full bg-gray-100 text-gray-400 font-semibold py-3 rounded-xl cursor-not-allowed"
+                    data-i18n="pack1_btn">Datang Langsung</button>
+            </div>
+
+            <div
+                class="bg-[#E8BDB6] rounded-3xl p-8 shadow-md transform md:-translate-y-2 flex flex-col justify-between">
+                <div>
+                    <h3 class="text-xl font-bold mb-2 text-[#5A2C22]" data-i18n="pack2_name">Paket Golden V.I.P 👑</h3>
+                    <div class="flex items-end gap-2 mb-4 text-[#5A2C22]">
+                        <span class="text-4xl font-bold">20K</span>
+                        <span class="pb-1 opacity-80" data-i18n="pack2_time">/ 20 Menit</span>
+                    </div>
+                    <span class="inline-block bg-white/40 text-[#5A2C22] text-xs font-semibold px-2 py-1 rounded mb-6"
+                        data-i18n="pack2_badge">PALING POPULER</span>
+
+                    <ul class="space-y-4 mb-8">
+                        <li class="flex items-center text-[#5A2C22] text-sm">
+                            <svg class="w-5 h-5 text-amber-600 mr-3" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-i18n="pack2_feat1">Booking via Web (Tanpa antre)</span>
+                        </li>
+                        <li class="flex items-center text-[#5A2C22] text-sm">
+                            <svg class="w-5 h-5 text-amber-600 mr-3" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-i18n="pack2_feat2">Gratis pinjam properti premium (Kacamata, Topi, Bunga)</span>
+                        </li>
+                        <li class="flex items-center text-[#5A2C22] text-sm">
+                            <svg class="w-5 h-5 text-amber-600 mr-3" fill="none" stroke="currentColor"
+                                viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M5 13l4 4L19 7"></path>
+                            </svg>
+                            <span data-i18n="pack2_feat3">Bantuan pengarahan gaya dari kru</span>
+                        </li>
+                    </ul>
+                </div>
+                <button
+                    class="w-full bg-[#5A2C22] text-white font-semibold py-3 rounded-xl hover:bg-[#432018] transition shadow-lg"
+                    data-i18n="pack2_btn">Booking Sekarang</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="lokasi" class="max-w-7xl mx-auto px-4 py-16">
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+            <div
+                class="relative w-full h-64 md:h-80 rounded-3xl overflow-hidden bg-gray-100 shadow-sm border border-gray-200">
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3946.1966134833033!2d116.0386437!3d-8.4802544!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dcde9ca315fcddf%3A0x2334aa64d39ec5f9!2sPantai%20Alang-Alang!5e0!3m2!1sid!2sid!4v1778421617091!5m2!1sid!2sid"
+                    class="w-full h-full absolute top-0 left-0" style="border:0;" allowfullscreen="" loading="lazy"
+                    referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <div>
+                <h2 class="text-3xl font-bold text-gray-900 mb-6" data-i18n="loc_title">Temukan Kami</h2>
+
+                <div class="bg-white rounded-xl p-5 mb-4 border border-gray-100 shadow-sm flex items-start">
+                    <div class="text-gray-400 mr-4 mt-1">🕒</div>
+                    <div>
+                        <h4 class="font-bold text-gray-900 text-sm mb-1" data-i18n="loc_hours_title">Jam Operasional
+                        </h4>
+                        <p class="text-gray-500 text-sm" data-i18n="loc_hours_desc">Setiap Hari: 06.00 - 18.30 WITA</p>
+                    </div>
+                </div>
+
+                <div class="bg-amber-50 rounded-xl p-5 mb-6 border border-amber-100 flex items-start">
+                    <div class="text-amber-500 mr-4 mt-1">🌅</div>
+                    <div>
+                        <h4 class="font-bold text-amber-900 text-sm mb-1" data-i18n="loc_tracker_title">Golden Hour
+                            Tracker</h4>
+                        <p class="text-amber-800 text-sm leading-relaxed" data-i18n="loc_tracker_desc">Datang jam
+                            <strong>17.30 - 18.15 WITA</strong> untuk cahaya sunset paling maksimal! Wajib booking VIP
+                            biar gak kehabisan slot.
+                        </p>
+                    </div>
+                </div>
+
+                <a href="https://maps.google.com/?q=Pantai+Alang-Alang" target="_blank" rel="noopener noreferrer"
+                    class="text-amber-700 font-semibold text-sm hover:underline flex items-center"
+                    data-i18n="loc_map_btn">
+                    Buka di Google Maps <span class="ml-1">→</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-[#EAE4E3] border-t border-gray-200 py-10 mt-10">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm">
+            <div class="font-bold text-lg text-amber-900 mb-4 md:mb-0">
+                ALANG-<br>ALANG
+            </div>
+            <div class="text-gray-500 text-center mb-4 md:mb-0 max-w-md" data-i18n="footer_copy">
+                © 2024 Mirror Selfie Pantai Alang-Alang. Terpancar dari Keindahan Golden Hour.
+            </div>
+            <div class="flex flex-col items-center md:items-end space-y-2">
+                <div class="space-x-4 text-gray-600">
+                    <a href="#" class="hover:text-amber-700 transition">Instagram</a>
+                    <a href="#" class="hover:text-amber-700 transition">TikTok</a>
+                    <a href="#" class="hover:text-amber-700 transition">WhatsApp</a>
+                </div>
+                <div class="text-gray-500 text-xs" data-i18n="footer_op">Operational: 06.00 - 18.30</div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            "id": {
+                "nav_layanan": "Layanan",
+                "nav_galeri": "Galeri",
+                "nav_harga": "Harga",
+                "nav_lokasi": "Lokasi",
+                "btn_amankan": "Amankan Slot",
+                "hero_badge": "✨ SPOT SUNSET #1 DI BALI",
+                "hero_title": "Mirrorkan Golden Hour-mu<br>di Pantai Alang-Alang!",
+                "hero_sub": "Estetik, simpel, dan cuma 5K sepuasnya bareng bestie. Tangkap momen paling magis hari ini sebelum matahari tenggelam.",
+                "btn_hero": "Amankan Slot Hari Ini",
+                "feat1_title": "Cuma 5K / 5 Menit",
+                "feat1_desc": "Harga pelajar, hasil sultan. Dapatkan foto estetik ala editorial majalah tanpa bikin kantong kering.",
+                "feat2_title": "Tanpa Batas Orang",
+                "feat2_desc": "Mau foto sendiri, berdua sama pasangan, atau se-RT sekalian, harga tetap sama! Seru-seruan bareng tanpa batas.",
+                "feat3_title": "Pakai HP Sendiri",
+                "feat3_desc": "Privasi 100% aman. Hasil foto langsung masuk ke gallery HP kamu, siap untuk langsung di-upload ke sosmed.",
+                "gallery_title": "Wall of Fame",
+                "gallery_sub": "Tag IG/Tiktok kami @MirrorkenAlangAlang untuk tampil di sini!",
+                "price_title": "Pilih Paketmu",
+                "price_sub": "Tersedia opsi untuk yang suka spontan atau yang mau persiapan matang.",
+                "pack1_name": "Paket Ekspres",
+                "pack1_time": "/ 5 Menit",
+                "pack1_feat1": "Langsung datang & antre",
+                "pack1_feat2": "Bebas bawa properti sendiri",
+                "pack1_feat3": "Tanpa batasan orang dalam 1 frame",
+                "pack1_btn": "Datang Langsung",
+                "pack2_name": "Paket Golden V.I.P 👑",
+                "pack2_time": "/ 20 Menit",
+                "pack2_badge": "PALING POPULER",
+                "pack2_feat1": "Booking via Web (Tanpa antre)",
+                "pack2_feat2": "Gratis pinjam properti premium (Kacamata, Topi, Bunga)",
+                "pack2_feat3": "Bantuan pengarahan gaya dari kru",
+                "pack2_btn": "Booking Sekarang",
+                "loc_title": "Temukan Kami",
+                "loc_hours_title": "Jam Operasional",
+                "loc_hours_desc": "Setiap Hari: 06.00 - 18.30 WITA",
+                "loc_tracker_title": "Golden Hour Tracker",
+                "loc_tracker_desc": "Datang jam <strong>17.30 - 18.15 WITA</strong> untuk cahaya sunset paling maksimal! Wajib booking VIP biar gak kehabisan slot.",
+                "loc_map_btn": "Buka di Google Maps →",
+                "footer_copy": "© 2024 Mirror Selfie Pantai Alang-Alang. Terpancar dari Keindahan Golden Hour.",
+                "footer_op": "Operational: 06.00 - 18.30"
+            },
+            "en": {
+                "nav_layanan": "Services",
+                "nav_galeri": "Gallery",
+                "nav_harga": "Pricing",
+                "nav_lokasi": "Location",
+                "btn_amankan": "Secure Slot",
+                "hero_badge": "✨ #1 SUNSET SPOT IN BALI",
+                "hero_title": "Mirror Your Golden Hour<br>at Alang-Alang Beach!",
+                "hero_sub": "Aesthetic, simple, and only 5K unlimited with your besties. Capture today's most magical moment before the sun sets.",
+                "btn_hero": "Secure Your Slot Today",
+                "feat1_title": "Only 5K / 5 Mins",
+                "feat1_desc": "Student price, royal results. Get magazine-style aesthetic photos without breaking the bank.",
+                "feat2_title": "Unlimited People",
+                "feat2_desc": "Solo, with a partner, or the whole neighborhood, the price is the same! Unlimited fun together.",
+                "feat3_title": "Use Your Own Phone",
+                "feat3_desc": "100% privacy secured. Photos go straight to your phone gallery, ready to be uploaded to social media.",
+                "gallery_title": "Wall of Fame",
+                "gallery_sub": "Tag our IG/Tiktok @MirrorkenAlangAlang to be featured here!",
+                "price_title": "Choose Your Package",
+                "price_sub": "Options available for spontaneous visits or well-prepared sessions.",
+                "pack1_name": "Express Package",
+                "pack1_time": "/ 5 Mins",
+                "pack1_feat1": "Walk-in & queue",
+                "pack1_feat2": "Free to bring own props",
+                "pack1_feat3": "No people limit in 1 frame",
+                "pack1_btn": "Walk-In Direct",
+                "pack2_name": "Golden V.I.P Package 👑",
+                "pack2_time": "/ 20 Mins",
+                "pack2_badge": "MOST POPULAR",
+                "pack2_feat1": "Web booking (Skip the queue)",
+                "pack2_feat2": "Free premium props loan (Glasses, Hats, Flowers)",
+                "pack2_feat3": "Posing direction assistance from crew",
+                "pack2_btn": "Book Now",
+                "loc_title": "Find Us",
+                "loc_hours_title": "Operational Hours",
+                "loc_hours_desc": "Everyday: 06.00 AM - 06.30 PM WITA",
+                "loc_tracker_title": "Golden Hour Tracker",
+                "loc_tracker_desc": "Come between <strong>17.30 - 18.15 WITA</strong> for maximum sunset lighting! VIP booking is required to secure your slot.",
+                "loc_map_btn": "Open in Google Maps →",
+                "footer_copy": "© 2024 Alang-Alang Beach Mirror Selfie. Radiating Golden Hour Beauty.",
+                "footer_op": "Operational: 06.00 AM - 06.30 PM"
+            }
+        };
+
+        const langSwitch = document.getElementById('langSwitch');
+
+        langSwitch.addEventListener('change', (e) => {
+            const lang = e.target.value;
+            const elements = document.querySelectorAll('[data-i18n]');
+
+            elements.forEach(el => {
+                const key = el.getAttribute('data-i18n');
+                if (translations[lang][key]) {
+                    el.innerHTML = translations[lang][key];
+                }
+            });
+        });
+    </script>
+</body>
+
+</html>
